@@ -10,4 +10,4 @@ The following scripts are located in the **de.bund.bfr.knime.tex2html** project.
 
 * **BuildPdfs.groovy**: This script runs pdflatex twice for all tutorials to generate the PDFs. Before executing it you might have to adjust the path to pdflatex.
 
-* **PutPdfsInZip.groovy**: This script creates to zip files, one with all English tutorials and one with all German tutorials. The files will be saved in the **de.bund.bfr.knime.tex2html** project.
+* **PutPdfsInZip.groovy**: This script creates two zip files, one with all English tutorials and one with all German tutorials. The files will be saved in the **de.bund.bfr.knime.tex2html** project.
